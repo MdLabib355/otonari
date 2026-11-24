@@ -24,7 +24,7 @@ Otonari (お隣, "next door") is an installable web app (PWA) that lets neighbor
 
 | 1. Join | 2. Ask | 3. Answer |
 |---|---|---|
-| <img src="docs/screenshots/1-join.png" width="240" alt="Create an account after scanning the poster"> | <img src="docs/screenshots/2-request.png" width="240" alt="Borrow request with a preview in Japanese"> | <img src="docs/screenshots/3-answer.png" width="240" alt="The lender's banner in polite Japanese and large text"> |
+| <img src="docs/screenshots/1-join.png" width="240" alt="Join page with the code from the poster filled in"> | <img src="docs/screenshots/2-request.png" width="240" alt="Borrow request with a preview in Japanese"> | <img src="docs/screenshots/3-answer.png" width="240" alt="The lender's banner in polite Japanese and large text"> |
 | Scan the poster, pick a nickname and a language. | The preview shows what your neighbor will read. | The lender reads polite Japanese in large text. |
 
 | 4. Handover | 5. Return | 6. Poster |
