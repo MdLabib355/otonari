@@ -22,11 +22,9 @@ Otonari (お隣, "next door") is an installable web app (PWA) that lets neighbor
 
 ## Screenshots
 
-<!-- Placeholders: replace the files in docs/screenshots/ with real screenshots, keeping the file names. -->
-
 | 1. Join | 2. Ask | 3. Answer |
 |---|---|---|
-| <img src="docs/screenshots/1-join.png" width="240" alt="Join page with the code from the poster filled in"> | <img src="docs/screenshots/2-request.png" width="240" alt="Borrow request with a preview in Japanese"> | <img src="docs/screenshots/3-answer.png" width="240" alt="The lender's banner in polite Japanese and large text"> |
+| <img src="docs/screenshots/1-join.png" width="240" alt="Create an account after scanning the poster"> | <img src="docs/screenshots/2-request.png" width="240" alt="Borrow request with a preview in Japanese"> | <img src="docs/screenshots/3-answer.png" width="240" alt="The lender's banner in polite Japanese and large text"> |
 | Scan the poster, pick a nickname and a language. | The preview shows what your neighbor will read. | The lender reads polite Japanese in large text. |
 
 | 4. Handover | 5. Return | 6. Poster |
@@ -231,8 +229,8 @@ The photos on the landing page (`client/public/landing/`) are from [Unsplash](ht
 
 | Name | Role |
 |---|---|
-| _Name 1_ | _Role (e.g. lead, backend)_ |
-| _Name 2_ | _Role (e.g. frontend: join, shelf, my items)_ |
-| _Name 3_ | _Role (e.g. frontend: borrowing, messages, notifications)_ |
-| _Name 4_ | _Role (e.g. photos, elder mode, language review)_ |
-| _Name 5_ | _Role (e.g. poster, proposal, demo video)_ |
+| Asim Baidya | Full-Stack Engineer |
+| Kazi Mohammed Irfan | DevOps & Full-Stack Engineer |
+| Mahinur Akhter | Full-Stack Engineer |
+| Md Mahmudur Rahman | Full-Stack Engineer |
+| Soikat Ahamed | Full-Stack Engineer & Tester |
